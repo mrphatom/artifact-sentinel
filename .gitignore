@@ -1,0 +1,6 @@
+/target/
+*.manifest.json
+.env
+.env.*
+!.env.example
+*.pem
